@@ -47,14 +47,14 @@
                 }
                 
  tbody tr:hover {
- background-color: #e9ecef; /* Un color suave para el efecto hover */
- }
+                background-color: #e9ecef; /* Un color suave para el efecto hover */
+                }
  .error-message {
- text-align: center;
- padding: 20px;
- color: #721c24;
- background-color: #f8d7da;
- border: 1px solid #f5c6cb;
- margin: 20px;
- border-radius: 5px;
- }
+               text-align: center;
+               padding: 20px;
+               color: #721c24;
+               background-color: #f8d7da;
+               border: 1px solid #f5c6cb;
+               margin: 20px;
+               border-radius: 5px;
+               }
